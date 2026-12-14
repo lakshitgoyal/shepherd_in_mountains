@@ -1,0 +1,6 @@
+{
+  "name": "Shepherd Holidays",
+  "description": "Mountain adventure tours across Ladakh, Spiti, Lahaul, Kashmir, Srinagar, and Dharamshala — treks, jeep safaris, camping, skiing, cycling, and bonfire dining from Manali, Himachal Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
